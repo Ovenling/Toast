@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import time
 
 
 def require(condition, message):
@@ -86,6 +87,40 @@ def find_release(repo, tag):
     return matches[0] if matches else None
 
 
+# GitHub can acknowledge creation before the draft or attestation is readable.
+RETRY_DELAYS = (2, 4, 8, 16, 30, 30, 30)
+
+
+def wait_for_draft(repo, tag):
+    for delay in (0, *RETRY_DELAYS):
+        if delay:
+            print(f"Waiting {delay}s for GitHub to list the {tag} draft", flush=True)
+            time.sleep(delay)
+        release = find_release(repo, tag)
+        if release is not None:
+            return release
+    raise SystemExit(f"GitHub did not return the draft release for {tag}")
+
+
+def verify_attestation(repo, tag):
+    command = ["gh", "release", "verify", tag, "--repo", repo]
+    for delay in (0, *RETRY_DELAYS):
+        if delay:
+            print(f"Waiting {delay}s for the {tag} release attestation", flush=True)
+            time.sleep(delay)
+        try:
+            result = subprocess.run(command, check=True, stderr=subprocess.PIPE, text=True)
+        except subprocess.CalledProcessError as error:
+            message = (error.stderr or "").strip()
+            if f"no attestations for tag {tag}" not in message:
+                raise SystemExit(message or str(error)) from error
+        else:
+            if result.stderr:
+                print(result.stderr, end="")
+            return
+    raise SystemExit(f"GitHub did not return a release attestation for {tag}")
+
+
 def verify_assets(repo, release_id, expected):
     pages = api(f"repos/{repo}/releases/{release_id}/assets?per_page=100", "--paginate", "--slurp")
     found = set()
@@ -114,8 +149,7 @@ def publish(directory):
     if release is None:
         subprocess.run(["gh", "release", "create", tag, "--repo", repo, "--verify-tag",
                         "--draft", "--generate-notes"], check=True)
-        release = find_release(repo, tag)
-        require(release is not None, "GitHub did not return the draft release")
+        release = wait_for_draft(repo, tag)
     require(release["draft"] and not release["prerelease"], f"{tag} is not a stable release draft")
     release_id = release["id"]
     missing = verify_assets(repo, release_id, expected)
@@ -124,8 +158,8 @@ def publish(directory):
                         *(str(directory / name) for name in sorted(missing))], check=True)
 
     # Publishing locks the tag and every asset. Recheck the draft before this step.
-    draft = find_release(repo, tag)
-    require(draft and draft["id"] == release_id and draft["draft"] and not draft["prerelease"],
+    draft = wait_for_draft(repo, tag)
+    require(draft["id"] == release_id and draft["draft"] and not draft["prerelease"],
             f"The draft for {tag} changed during upload")
     require(not verify_assets(repo, release_id, expected), "Draft is missing release assets")
     verify_tag(repo, tag, commit)
@@ -135,7 +169,7 @@ def publish(directory):
             "GitHub did not return the expected immutable published release")
     verify_tag(repo, tag, commit)
     require(not verify_assets(repo, release_id, expected), "Published assets are incomplete")
-    subprocess.run(["gh", "release", "verify", tag, "--repo", repo], check=True)
+    verify_attestation(repo, tag)
 
 
 def main():

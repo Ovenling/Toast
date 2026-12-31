@@ -26,7 +26,7 @@ In **Settings → Secrets and variables → Actions**, add these repository secr
 
 Use the dedicated Toast release keystore (`release.p12`, alias `toast`) for
 this and future releases. The signing key differs from the development
-builds 0.2.21–0.2.23. Version 0.1.0 uses Android version code 1. Back up
+builds 0.2.21–0.2.23. Version 0.1.1 uses Android version code 2. Back up
 any important data before removing a development build for a fresh install.
 
 The workflow checks the signed APK against this release certificate SHA-256
@@ -50,7 +50,7 @@ This build accepts Room database version 4 and JSON schema 2. Earlier database a
 
 Increase `versionCode` for each new Android update and set `versionName` in
 `app/build.gradle.kts`. Push the exact matching numeric tag, such as
-`v0.1.0`. The workflow checks the tag and commit against the push event
+`v0.1.1`. The workflow checks the tag and commit against the push event
 and uses that commit for both signing and publication.
 
 The signing job verifies the unsigned APK’s SHA-256 before the signing
@@ -58,6 +58,10 @@ step runs. It checks the application ID, version, signature and alignment,
 then records the SHA-256 of the resulting `SHA256SUMS` file. The publish
 job verifies that digest and the APK bytes before contacting GitHub.
 The only release assets are `toast-VERSION.apk` and `SHA256SUMS`.
+
+The publisher retries draft lookup and attestation verification if GitHub
+needs time to show them. Each check allows up to two minutes of backoff.
+It never retries release creation, uploads or publication automatically.
 
 A retry can resume a matching draft. It uploads only missing files and
 stops on an unexpected file, a conflicting digest or a changed tag. It
