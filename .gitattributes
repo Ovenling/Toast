@@ -1,0 +1,9 @@
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Keep upstream license bytes and the dependency inventory unchanged.
+app/src/main/assets/licenses/*.txt -text -whitespace
+app/src/androidTest/assets/licenses/*.txt -text -whitespace
+docs/licenses/*.txt -text -whitespace
+docs/licenses/runtime-dependencies.tsv -text -whitespace

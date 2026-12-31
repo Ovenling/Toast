@@ -1,0 +1,123 @@
+coordinate	producerLicense	licenseURL	artifactSHA256
+androidx.activity:activity:1.11.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	activity-1.11.0.aar:26726186b34f90b0fe55bbf0ebbf640ade99915bc35f4cb0153ddcf751499bd3
+androidx.activity:activity-compose:1.11.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	activity-compose-1.11.0.aar:03d5232a9371338475a3d9e40cabeb072faab16dd01d94b481c1ebf13535c59a
+androidx.activity:activity-ktx:1.11.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	activity-ktx-1.11.0.aar:3663f6811a3c6c0c28f8ba82ba5e9f363f4bc12ee53155794f456d3c5b2acae3
+androidx.annotation:annotation:1.9.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.annotation:annotation-experimental:1.5.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	annotation-experimental-1.5.0.aar:02b0a4256618f85386c92e5cec166dc7f300820888a290227a3c0c65b82cbb36
+androidx.annotation:annotation-jvm:1.9.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	annotation-jvm-1.9.1.jar:1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0
+androidx.arch.core:core-common:2.2.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	core-common-2.2.0.jar:65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41
+androidx.arch.core:core-runtime:2.2.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	core-runtime-2.2.0.aar:a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47
+androidx.autofill:autofill:1.0.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	autofill-1.0.0.aar:c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd
+androidx.collection:collection:1.5.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.collection:collection-jvm:1.5.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	collection-jvm-1.5.0.jar:70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341
+androidx.collection:collection-ktx:1.5.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	collection-ktx-1.5.0.jar:939b4a8697640e77d83e4e8b4c4a9d18f8130198c5961194af8dd9db9dc7c353
+androidx.compose:compose-bom:2025.10.01	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.animation:animation:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.animation:animation-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	animation.aar:5f73c368c07c0a83f65f9d5c2aa9fb05e8e36819a071c4225d591c016e01869e
+androidx.compose.animation:animation-core:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.animation:animation-core-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	animation-core.aar:28f69959521b86dd47a66d9138f709bf16e51b8479c7e163905fc9f5c8acef66
+androidx.compose.foundation:foundation:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.foundation:foundation-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	foundation-release.aar:1b566a1c9f1e741bea937a812b3af628a51fbf0c7151b4587381e2645d6f9729
+androidx.compose.foundation:foundation-layout:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.foundation:foundation-layout-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	foundation-layout.aar:f4a594f3e9966db6eadea24142acf267c324933958133f2a5955ca6c725ae3c1
+androidx.compose.material:material:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.material:material-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	material.aar:c6f7d710a707ef49a84435f5e534314deaebf5977c5b0b10fdfd4b6b475609e2
+androidx.compose.material:material-ripple:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.material:material-ripple-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	material-ripple.aar:175bdfd522b2d2f6f9674f0fc6edea91f764ec35979c471ac0598d940554a648
+androidx.compose.material3:material3:1.4.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.material3:material3-android:1.4.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	material3.aar:3a37e8b36df3822fe1e6059f0f9fafda8800388860477624ac1b9422c418a36e
+androidx.compose.runtime:runtime:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.runtime:runtime-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	runtime.aar:caf1bfc6a83ed9e6cc7c8d7cc15f9fd8522955304f4e5d878473541814a23f67
+androidx.compose.runtime:runtime-annotation:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.runtime:runtime-annotation-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	runtime-annotation.aar:a23f74b8aa389e27145544bb4e91a3de1c75e200351211a57965533eb4b41cf0
+androidx.compose.runtime:runtime-saveable:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.runtime:runtime-saveable-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	runtime-saveable.aar:da0880a83e8c9f841bfe3d67b03b0eed1e4476499ecd6fae814e8531809c9128
+androidx.compose.ui:ui:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-release.aar:f49671f5b9174cc9f25206ff23d5234ef0b927ef04b2a847bd361e12c79c9cee
+androidx.compose.ui:ui-geometry:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-geometry-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-geometry.aar:ee3f89f74ef72a9f69608211c1af9124febe7498f0c448a7a1e4734b50564fa4
+androidx.compose.ui:ui-graphics:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-graphics-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-graphics-release.aar:9f07bc209a07e8655e66a5aca4668cf700d9ce292f358874f498be305565f4e7
+androidx.compose.ui:ui-test-manifest:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-test-manifest-1.9.4.aar:04418c33a60e718eac0aef35dc05def562479c1171c3fda5c128544753b4254a
+androidx.compose.ui:ui-text:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-text-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-text.aar:c456cbff1eb863b3fda101330f962268f7df1984f7f9b0f5302ebe6461b055aa
+androidx.compose.ui:ui-tooling:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-tooling-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-tooling.aar:132515ec85cd828017670142c43f6c77fbebc8e095efe8903a65d041831f5cb4
+androidx.compose.ui:ui-tooling-data:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-tooling-data-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-tooling-data.aar:74defc0b3f24406663c26a41dc29439fe3ac8eaf90ffa4b40f62f9e5ff502dd7
+androidx.compose.ui:ui-tooling-preview:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-tooling-preview-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-tooling-preview.aar:8b3ba9329308ff61e0f69554fd7b5462757cf8b1b4a186c1fb9c201b60e78837
+androidx.compose.ui:ui-unit:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-unit-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-unit.aar:26e943da2cbaa4b6c9c20c4b12cc390f64dbc66f3991834665f185da31bd33a5
+androidx.compose.ui:ui-util:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.compose.ui:ui-util-android:1.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	ui-util.aar:50f8fd06f7827c36bbe39b55f26c009633456fd1d520791cd1dbec024733d2c5
+androidx.concurrent:concurrent-futures:1.1.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	concurrent-futures-1.1.0.jar:0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e
+androidx.core:core:1.15.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	core-1.15.0.aar:432b85a1974076e14b487ece4a28c59a84f1b9efc3fc8be72cd7f05d32055e51
+androidx.core:core-ktx:1.15.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	core-ktx-1.15.0.aar:c72c97ff4a32308bcaf3061eea5ddf33455ce413cee4aa1d5c82440c5759d4bc
+androidx.core:core-viewtree:1.0.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	core-viewtree-1.0.0.aar:dc1b678d58ebcf2bfa1587be68ff826694ce3d221251b9ef30d4d4b36297e6de
+androidx.customview:customview-poolingcontainer:1.0.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	customview-poolingcontainer-1.0.0.aar:3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752
+androidx.datastore:datastore:1.1.7	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.datastore:datastore-android:1.1.7	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	datastore-release.aar:26c12c6417e7e4cfd36386aa8cc2b9839fe87a6792f820805827bde4d27f9e6e
+androidx.datastore:datastore-core:1.1.7	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.datastore:datastore-core-android:1.1.7	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	datastore-core-release.aar:adca1d7cde73406fcca2a0eeabac63459adc9d1fe201b79ba08711fa2e331984
+androidx.datastore:datastore-core-okio:1.1.7	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.datastore:datastore-core-okio-jvm:1.1.7	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	datastore-core-okio-jvm-1.1.7.jar:291506b4fce398249793e327207635bd4df25181d9539808d7181a4abd0875f5
+androidx.emoji2:emoji2:1.4.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	emoji2-1.4.0.aar:433febd3434a45667176c76a64f3f205ca6335a6b544c5b5d57f25a38a375242
+androidx.graphics:graphics-path:1.0.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	graphics-path-1.0.1.aar:8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03
+androidx.interpolator:interpolator:1.0.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	interpolator-1.0.0.aar:33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a
+androidx.lifecycle:lifecycle-common:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.lifecycle:lifecycle-common-java8:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-common-java8-2.9.4.jar:497dd84de9f2fd46324f25f9a3af032d3a23d087e87af515c4b19435f6d6a651
+androidx.lifecycle:lifecycle-common-jvm:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-common-jvm-2.9.4.jar:37d89b2101f074ac6c260917dabb185607645ee200aa3018c7c5bde70edcf184
+androidx.lifecycle:lifecycle-livedata-core:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-livedata-core-2.9.4.aar:ea866f0c379d1f92837994010ab5ac0a5d5499dbab521efc71b3bc2b497d6ba4
+androidx.lifecycle:lifecycle-process:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-process-2.9.4.aar:4784b8d083c211e076d9115bfa1737f7e0f62b553e801cf50caa4400e34a95d6
+androidx.lifecycle:lifecycle-runtime:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.lifecycle:lifecycle-runtime-android:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-runtime-release.aar:86f16a1330eb23600ba90d0334b3e1db38d3a30c8b1efcd92ca21aa85afa8173
+androidx.lifecycle:lifecycle-runtime-compose:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-runtime-compose-release.aar:b6803f906a89fd85c77df343dd4aeeb349125ca79e12d55d68d4cf42f42231f6
+androidx.lifecycle:lifecycle-runtime-ktx:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-runtime-ktx.aar:970199c9ed1ac13d620aa8de7f8abbc28ce80653c3ce328d0ac2f15272b56e1b
+androidx.lifecycle:lifecycle-viewmodel:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.lifecycle:lifecycle-viewmodel-android:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-viewmodel-release.aar:4b236b2e504db5ca5d09334fef05aa8cdc31ee35a433c3aa4d0420efa9613332
+androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-viewmodel-ktx-2.9.4.aar:b7d58bb86bb8e2ccc607d1f8570e714810f7cfb3feba37d375ff1646383435a1
+androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	lifecycle-viewmodel-savedstate-release.aar:079441c43fa3ff8ea7a02df3b12eec483c3e57583f832cfaff663750527c1421
+androidx.profileinstaller:profileinstaller:1.4.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	profileinstaller-1.4.0.aar:d502141fcce902430f62b674c32aecd0f75262e7ee2cd15c74adb617cd13130a
+androidx.room:room-common:2.8.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.room:room-common-jvm:2.8.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	room-common-jvm-2.8.4.jar:dc7b4e1a75a790f29c97afd5516b8bf8002d9b6e83e295bc569b33566f3b1ec0
+androidx.room:room-runtime:2.8.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.room:room-runtime-android:2.8.4	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	room-runtime.aar:3293575082024fa0a92b081c4e2d0609f14b5c109635ec227bc509db141a4e20
+androidx.savedstate:savedstate:1.3.3	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.savedstate:savedstate-android:1.3.3	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	savedstate-release.aar:3d40baf742e6bdc90ada4650502e1d08c55cb5d8c045870d2c7c6d89f237d064
+androidx.savedstate:savedstate-compose:1.3.3	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.savedstate:savedstate-compose-android:1.3.3	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	savedstate-compose.aar:ec3c09338a005136697824e8ca52ebb4a51b055258e670d4bd2e1f992e32945e
+androidx.savedstate:savedstate-ktx:1.3.3	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	savedstate-ktx-1.3.3.aar:c4df27ba3fef3674da4c5cae64f43ff251f8f9b7507c6597e95a5b7f64860c6c
+androidx.sqlite:sqlite:2.6.2	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.sqlite:sqlite-android:2.6.2	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	sqlite.aar:514f8de4f7bdba2fa8d748d2b22fdcdfb623bd3770a667bf0adc0ad259f03ed2
+androidx.sqlite:sqlite-framework:2.6.2	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.sqlite:sqlite-framework-android:2.6.2	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	sqlite-framework.aar:b19125c7fff34222e0f380361fc179ab214e4d82e1a50b0c068ca26c851a6231
+androidx.startup:startup-runtime:1.1.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	startup-runtime-1.1.1.aar:e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3
+androidx.tracing:tracing:1.2.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	tracing-1.2.0.aar:6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2
+androidx.versionedparcelable:versionedparcelable:1.1.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	versionedparcelable-1.1.1.aar:57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4
+androidx.window:window:1.5.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	window-1.5.1.aar:3c3061966f012fc22f2e99701f683e82e732435ae2f2a1d5b2f99d82bb7b8864
+androidx.window:window-core:1.5.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+androidx.window:window-core-android:1.5.1	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	window-core.aar:b289ce85090f1f976569fa92bbac84011f54ba1b21f0ce883655b34c8f9f9eea
+com.google.guava:listenablefuture:1.0	The Apache Software License, Version 2.0 (inherited guava-parent:26.0-android)	http://www.apache.org/licenses/LICENSE-2.0.txt	listenablefuture-1.0.jar:e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069
+com.squareup.okio:okio:3.4.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+com.squareup.okio:okio-jvm:3.4.0	The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	okio-jvm-3.4.0.jar:0139ec7a506dbbd54cad62291b019cb850534be097c8c66c1000d5fbe8edef3e
+org.jetbrains:annotations:23.0.0	The Apache Software License, Version 2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	annotations-23.0.0.jar:7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05
+org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22	The Apache License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	kotlin-android-extensions-runtime-1.9.22.jar:f00537c7023e604933f6a9563b1bb3b83e61fbfd2cc3d0e9900d616bab6862a4
+org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22	The Apache License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	kotlin-parcelize-runtime-1.9.22.jar:f0077f35ec828e148ac92d0c6aa141a732b5eb7a4a391679aeefa59fa9a1a5cc
+org.jetbrains.kotlin:kotlin-stdlib:2.2.21	Apache-2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	kotlin-stdlib-2.2.21.jar:6558a3d233da56a20934b32159f9db5f86ed5816ef098f78a2c223dc6abb79dd
+org.jetbrains.kotlin:kotlin-stdlib-common:2.2.21	Apache-2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	
+org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0	The Apache License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	kotlin-stdlib-jdk7-1.8.0.jar:4c889d1d9803f5f2eb6c1592a6b7e62369ac7660c9eee15aba16fec059163666
+org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0	The Apache License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	kotlin-stdlib-jdk8-1.8.0.jar:05b62804441b0c9a1920b6b7d5cf7329a4e24b6258478e32b1f046ca01900946
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	kotlinx-coroutines-android-1.10.2.jar:e713f1f874244115a07571065cffa0f24f5e78300e9720fea16de3af1d75fd41
+org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.10.2	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	
+org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.10.2	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	kotlinx-coroutines-core-jvm-1.10.2.jar:5ca175b38df331fd64155b35cd8cae1251fa9ee369709b36d42e0a288ccce3fd
+org.jetbrains.kotlinx:kotlinx-serialization-bom:1.9.0	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	
+org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	
+org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	kotlinx-serialization-core-jvm-1.9.0.jar:1f0afa172110e45a7231ef1b44ae8fd84c1ebaff96f3fc3ad68ef8c48120b59c
+org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	
+org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.9.0	Apache-2.0	https://www.apache.org/licenses/LICENSE-2.0.txt	kotlinx-serialization-json-jvm-1.9.0.jar:d94cc34cae39246a1af74fda63f9c4812ce12216ef641d5fa3bbbb539a6922d8
+org.jspecify:jspecify:1.0.0	The Apache License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt	jspecify-1.0.0.jar:1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab

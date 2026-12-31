@@ -1,0 +1,488 @@
+{
+  "ink_weather": {
+    "speed": 1,
+    "time_offset": 0,
+    "spread": 1.28,
+    "detail": 1,
+    "glow": 0.62,
+    "blue": [
+      0.025,
+      0.115,
+      0.48
+    ],
+    "violet": [
+      0.3,
+      0.13,
+      0.55
+    ],
+    "rose": [
+      0.99,
+      0.37,
+      0.52
+    ],
+    "cyan": [
+      0.08,
+      0.67,
+      0.76
+    ]
+  },
+  "aurora": {
+    "speed": 0.3,
+    "wave_amplitude": 0.12,
+    "wave_detail": 0.04,
+    "ribbon_y": 0.74,
+    "ribbon_width": 16,
+    "filament_density": 170,
+    "glow": 1,
+    "background": [
+      0.045,
+      0.054,
+      0.057
+    ],
+    "gold": [
+      0.68,
+      0.47,
+      0.17
+    ],
+    "teal": [
+      0.08,
+      0.4,
+      0.34
+    ]
+  },
+  "velvet_light": {
+    "position_x": 0.7,
+    "position_y": 0.62,
+    "radius": 0.45,
+    "softness": 0.9,
+    "intensity": 0.65,
+    "drift": 0.12,
+    "angle": -24,
+    "stretch": 1.8,
+    "grain": 0.035,
+    "speed": 0.35,
+    "time_offset": 0,
+    "seed": 7,
+    "background": [
+      0.012,
+      0.015,
+      0.032
+    ],
+    "warm": [
+      0.96,
+      0.74,
+      0.52
+    ],
+    "cool": [
+      0.32,
+      0.25,
+      0.62
+    ],
+    "blue": [
+      0.08,
+      0.18,
+      0.48
+    ]
+  },
+  "silk_current": {
+    "fold_scale": 1.4,
+    "flow_angle": -25,
+    "warp": 0.45,
+    "sheen": 0.65,
+    "sharpness": 32,
+    "light_angle": 135,
+    "quiet_area": 0.65,
+    "grain": 0.012,
+    "speed": 0.2,
+    "time_offset": 0,
+    "seed": 9,
+    "background": [
+      0.008,
+      0.023,
+      0.043
+    ],
+    "petrol": [
+      0.035,
+      0.2,
+      0.31
+    ],
+    "sea_glass": [
+      0.65,
+      0.91,
+      0.87
+    ]
+  },
+  "dune_light": {
+    "scale": 1.3,
+    "height": 0.45,
+    "ridge_count": 4,
+    "warp": 0.2,
+    "light_angle": 35,
+    "light_height": 0.65,
+    "contrast": 1,
+    "grain": 0.06,
+    "speed": 0.12,
+    "time_offset": 0,
+    "seed": 4,
+    "sand": [
+      0.98,
+      0.82,
+      0.65
+    ],
+    "clay": [
+      0.62,
+      0.28,
+      0.18
+    ],
+    "background": [
+      1,
+      0.87,
+      0.72
+    ]
+  },
+  "prism_drift": {
+    "rib_count": 18,
+    "angle": -8,
+    "bend": 0.6,
+    "refraction": 0.45,
+    "dispersion": 0.18,
+    "glow": 1,
+    "quiet_area": 0.95,
+    "grain": 0.008,
+    "speed": 0.12,
+    "time_offset": 0,
+    "seed": 21,
+    "background": [
+      0.012,
+      0.018,
+      0.052
+    ],
+    "indigo": [
+      0.055,
+      0.1,
+      0.4
+    ],
+    "violet": [
+      0.4,
+      0.12,
+      0.66
+    ],
+    "apricot": [
+      1,
+      0.52,
+      0.24
+    ]
+  },
+  "eclipse_halo": {
+    "radius": 0.515,
+    "center_x": 0.896,
+    "center_y": 0.497,
+    "softness": 0.18,
+    "glow": 0.8,
+    "rim_width": 0.02,
+    "light_angle": -140,
+    "drift": 0.025,
+    "quiet_area": 0.9,
+    "grain": 0.01,
+    "speed": 0.08,
+    "time_offset": 0,
+    "seed": 23,
+    "background": [
+      0.004,
+      0.007,
+      0.012
+    ],
+    "apricot": [
+      1,
+      0.61,
+      0.36
+    ],
+    "ivory": [
+      1,
+      0.98,
+      0.9
+    ]
+  },
+  "chromatic_weave": {
+    "density": 32,
+    "warp": 0.35,
+    "interference": 0.6,
+    "angle": 0,
+    "line_width": 0.035,
+    "glow": 0.65,
+    "quiet_area": 0.95,
+    "grain": 0.008,
+    "speed": 0.12,
+    "time_offset": 0,
+    "seed": 19,
+    "background": [
+      0.003,
+      0.009,
+      0.016
+    ],
+    "teal": [
+      0.05,
+      0.55,
+      0.7
+    ],
+    "violet": [
+      0.45,
+      0.08,
+      0.9
+    ],
+    "amber": [
+      1,
+      0.63,
+      0.35
+    ]
+  },
+  "paper_fold": {
+    "folds": 3,
+    "depth": 0.25,
+    "angle": 30,
+    "spread": 21,
+    "softness": 0.06,
+    "anchor_x": 0.4,
+    "anchor_y": 0.81,
+    "drift": 0.04,
+    "quiet_area": 0.8,
+    "grain": 0.008,
+    "speed": 0.06,
+    "time_offset": 0,
+    "seed": 17,
+    "ivory": [
+      0.99,
+      0.96,
+      0.9
+    ],
+    "peach": [
+      1,
+      0.83,
+      0.69
+    ],
+    "shadow": [
+      0.66,
+      0.61,
+      0.69
+    ]
+  },
+  "porcelain_pulse": {
+    "ridges": 8,
+    "depth": 0.35,
+    "softness": 0.7,
+    "center_x": 1.06,
+    "center_y": 0.36,
+    "oval": 0.58,
+    "distortion": 0.25,
+    "light_angle": -135,
+    "quiet_area": 0.9,
+    "grain": 0.004,
+    "speed": 0.12,
+    "time_offset": 0,
+    "seed": 37,
+    "ivory": [
+      0.96,
+      0.935,
+      0.9
+    ],
+    "mist": [
+      0.64,
+      0.69,
+      0.73
+    ],
+    "rose": [
+      1,
+      0.79,
+      0.66
+    ]
+  },
+  "topographic_drift": {
+    "density": 22,
+    "line_width": 0.75,
+    "drift": 0.1,
+    "glow": 1,
+    "grain": 0.015,
+    "speed": 0.16,
+    "time_offset": 0,
+    "seed": 41,
+    "background": [
+      0.035,
+      0.047,
+      0.055
+    ],
+    "teal": [
+      0.14,
+      0.28,
+      0.32
+    ],
+    "cyan": [
+      0.19,
+      0.65,
+      0.8
+    ]
+  },
+  "lava_lagoon": {
+    "scale": 1,
+    "drift": 0.12,
+    "edge_width": 0.014,
+    "glow": 1,
+    "grain": 0.018,
+    "speed": 0.18,
+    "time_offset": 0,
+    "seed": 43,
+    "background": [
+      0.082353,
+      0.054902,
+      0.094118
+    ],
+    "plum": [
+      0.207843,
+      0.054902,
+      0.14902
+    ],
+    "coral": [
+      0.933333,
+      0.266667,
+      0.196078
+    ],
+    "gold": [
+      1,
+      0.815686,
+      0.470588
+    ]
+  },
+  "orbiting_arcs": {
+    "band_width": 0.12,
+    "rotation": 0,
+    "glow": 1,
+    "grain": 0.02,
+    "speed": 0.1,
+    "time_offset": 0,
+    "seed": 47,
+    "background": [
+      0.062745,
+      0.07451,
+      0.082353
+    ],
+    "petrol": [
+      0.090196,
+      0.188235,
+      0.25098
+    ],
+    "cyan": [
+      0.137255,
+      0.721569,
+      0.937255
+    ],
+    "amber": [
+      0.87451,
+      0.694118,
+      0.478431
+    ]
+  },
+  "pentagon_tunnel": {
+    "center_x": 0.5,
+    "center_y": 0.48,
+    "rotation": 0,
+    "spacing": 0.24,
+    "glow": 1,
+    "vignette": 0.25,
+    "grain": 0.008,
+    "speed": 0.22,
+    "time_offset": 0,
+    "seed": 7,
+    "background": [
+      0.06,
+      0.062,
+      0.065
+    ],
+    "band": [
+      0.16,
+      0.165,
+      0.17
+    ],
+    "blue": [
+      0.03,
+      0.19,
+      0.27
+    ]
+  },
+  "swirly_tunnel": {
+    "center_x": 0.5,
+    "center_y": 0.48,
+    "rotation": 0,
+    "spacing": 0.32,
+    "swirl": 5,
+    "twist": 0.08,
+    "glow": 1,
+    "vignette": 0.25,
+    "grain": 0.008,
+    "speed": 0.22,
+    "time_offset": 0,
+    "seed": 7,
+    "background": [
+      0.04,
+      0.042,
+      0.045
+    ],
+    "band": [
+      0.14,
+      0.145,
+      0.15
+    ],
+    "blue": [
+      0.005,
+      0.19,
+      0.3
+    ]
+  },
+  "synthwave": {
+    "horizon": 0.59,
+    "sun_x": 0.5,
+    "sun_y": 0.38,
+    "sun_radius": 0.273,
+    "stripe_count": 7,
+    "mountain_height": 0.115,
+    "grid_scale": 1,
+    "grid_width": 1.1,
+    "glow": 0.65,
+    "speed": 0.45,
+    "time_offset": 0,
+    "seed": 17,
+    "background": [
+      0.028,
+      0.008,
+      0.095
+    ],
+    "haze": [
+      0.82,
+      0.008,
+      0.48
+    ],
+    "sun_top": [
+      1,
+      0.91,
+      0.16
+    ],
+    "sun_bottom": [
+      1,
+      0.025,
+      0.42
+    ],
+    "mountain": [
+      0.08,
+      0.022,
+      0.15
+    ],
+    "grid_pink": [
+      0.95,
+      0.025,
+      0.8
+    ],
+    "grid_blue": [
+      0.3,
+      0.12,
+      1
+    ]
+  }
+}

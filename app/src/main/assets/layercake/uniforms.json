@@ -1,0 +1,1744 @@
+{
+  "aurora": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "wave_amplitude",
+      "glsl_name": "u_wave_amplitude",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "wave_detail",
+      "glsl_name": "u_wave_detail",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "ribbon_y",
+      "glsl_name": "u_ribbon_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "ribbon_width",
+      "glsl_name": "u_ribbon_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "filament_density",
+      "glsl_name": "u_filament_density",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "gold",
+      "glsl_name": "u_gold",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "teal",
+      "glsl_name": "u_teal",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "chromatic_weave": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "density",
+      "glsl_name": "u_density",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "warp",
+      "glsl_name": "u_warp",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "interference",
+      "glsl_name": "u_interference",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "angle",
+      "glsl_name": "u_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "line_width",
+      "glsl_name": "u_line_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "quiet_area",
+      "glsl_name": "u_quiet_area",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "teal",
+      "glsl_name": "u_teal",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "violet",
+      "glsl_name": "u_violet",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "amber",
+      "glsl_name": "u_amber",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "dune_light": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "scale",
+      "glsl_name": "u_scale",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "height",
+      "glsl_name": "u_height",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "ridge_count",
+      "glsl_name": "u_ridge_count",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "warp",
+      "glsl_name": "u_warp",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "light_angle",
+      "glsl_name": "u_light_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "light_height",
+      "glsl_name": "u_light_height",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "contrast",
+      "glsl_name": "u_contrast",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "sand",
+      "glsl_name": "u_sand",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "clay",
+      "glsl_name": "u_clay",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "eclipse_halo": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "radius",
+      "glsl_name": "u_radius",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "center_x",
+      "glsl_name": "u_center_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "center_y",
+      "glsl_name": "u_center_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "softness",
+      "glsl_name": "u_softness",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "rim_width",
+      "glsl_name": "u_rim_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "light_angle",
+      "glsl_name": "u_light_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "drift",
+      "glsl_name": "u_drift",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "quiet_area",
+      "glsl_name": "u_quiet_area",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "apricot",
+      "glsl_name": "u_apricot",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "ivory",
+      "glsl_name": "u_ivory",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "ink_weather": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "spread",
+      "glsl_name": "u_spread",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "detail",
+      "glsl_name": "u_detail",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "blue",
+      "glsl_name": "u_blue",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "violet",
+      "glsl_name": "u_violet",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "rose",
+      "glsl_name": "u_rose",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "cyan",
+      "glsl_name": "u_cyan",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "lava_lagoon": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "scale",
+      "glsl_name": "u_scale",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "drift",
+      "glsl_name": "u_drift",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "edge_width",
+      "glsl_name": "u_edge_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "plum",
+      "glsl_name": "u_plum",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "coral",
+      "glsl_name": "u_coral",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "gold",
+      "glsl_name": "u_gold",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "orbiting_arcs": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "band_width",
+      "glsl_name": "u_band_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "rotation",
+      "glsl_name": "u_rotation",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "petrol",
+      "glsl_name": "u_petrol",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "cyan",
+      "glsl_name": "u_cyan",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "amber",
+      "glsl_name": "u_amber",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "paper_fold": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "folds",
+      "glsl_name": "u_folds",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "depth",
+      "glsl_name": "u_depth",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "angle",
+      "glsl_name": "u_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "spread",
+      "glsl_name": "u_spread",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "softness",
+      "glsl_name": "u_softness",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "anchor_x",
+      "glsl_name": "u_anchor_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "anchor_y",
+      "glsl_name": "u_anchor_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "drift",
+      "glsl_name": "u_drift",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "quiet_area",
+      "glsl_name": "u_quiet_area",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "ivory",
+      "glsl_name": "u_ivory",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "peach",
+      "glsl_name": "u_peach",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "shadow",
+      "glsl_name": "u_shadow",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "pentagon_tunnel": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "center_x",
+      "glsl_name": "u_center_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "center_y",
+      "glsl_name": "u_center_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "rotation",
+      "glsl_name": "u_rotation",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "spacing",
+      "glsl_name": "u_spacing",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "vignette",
+      "glsl_name": "u_vignette",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "band",
+      "glsl_name": "u_band",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "blue",
+      "glsl_name": "u_blue",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "porcelain_pulse": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "ridges",
+      "glsl_name": "u_ridges",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "depth",
+      "glsl_name": "u_depth",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "softness",
+      "glsl_name": "u_softness",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "center_x",
+      "glsl_name": "u_center_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "center_y",
+      "glsl_name": "u_center_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "oval",
+      "glsl_name": "u_oval",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "distortion",
+      "glsl_name": "u_distortion",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "light_angle",
+      "glsl_name": "u_light_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "quiet_area",
+      "glsl_name": "u_quiet_area",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "ivory",
+      "glsl_name": "u_ivory",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "mist",
+      "glsl_name": "u_mist",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "rose",
+      "glsl_name": "u_rose",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "prism_drift": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "rib_count",
+      "glsl_name": "u_rib_count",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "angle",
+      "glsl_name": "u_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "bend",
+      "glsl_name": "u_bend",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "refraction",
+      "glsl_name": "u_refraction",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "dispersion",
+      "glsl_name": "u_dispersion",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "quiet_area",
+      "glsl_name": "u_quiet_area",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "indigo",
+      "glsl_name": "u_indigo",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "violet",
+      "glsl_name": "u_violet",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "apricot",
+      "glsl_name": "u_apricot",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "silk_current": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "fold_scale",
+      "glsl_name": "u_fold_scale",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "flow_angle",
+      "glsl_name": "u_flow_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "warp",
+      "glsl_name": "u_warp",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "sheen",
+      "glsl_name": "u_sheen",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "sharpness",
+      "glsl_name": "u_sharpness",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "light_angle",
+      "glsl_name": "u_light_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "quiet_area",
+      "glsl_name": "u_quiet_area",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "petrol",
+      "glsl_name": "u_petrol",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "sea_glass",
+      "glsl_name": "u_sea_glass",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "swirly_tunnel": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "center_x",
+      "glsl_name": "u_center_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "center_y",
+      "glsl_name": "u_center_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "rotation",
+      "glsl_name": "u_rotation",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "spacing",
+      "glsl_name": "u_spacing",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "swirl",
+      "glsl_name": "u_swirl",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "twist",
+      "glsl_name": "u_twist",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "vignette",
+      "glsl_name": "u_vignette",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "band",
+      "glsl_name": "u_band",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "blue",
+      "glsl_name": "u_blue",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "synthwave": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "horizon",
+      "glsl_name": "u_horizon",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "sun_x",
+      "glsl_name": "u_sun_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "sun_y",
+      "glsl_name": "u_sun_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "sun_radius",
+      "glsl_name": "u_sun_radius",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "stripe_count",
+      "glsl_name": "u_stripe_count",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "mountain_height",
+      "glsl_name": "u_mountain_height",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grid_scale",
+      "glsl_name": "u_grid_scale",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grid_width",
+      "glsl_name": "u_grid_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "haze",
+      "glsl_name": "u_haze",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "sun_top",
+      "glsl_name": "u_sun_top",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "sun_bottom",
+      "glsl_name": "u_sun_bottom",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "mountain",
+      "glsl_name": "u_mountain",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "grid_pink",
+      "glsl_name": "u_grid_pink",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "grid_blue",
+      "glsl_name": "u_grid_blue",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "topographic_drift": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "density",
+      "glsl_name": "u_density",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "line_width",
+      "glsl_name": "u_line_width",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "drift",
+      "glsl_name": "u_drift",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "glow",
+      "glsl_name": "u_glow",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "teal",
+      "glsl_name": "u_teal",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "cyan",
+      "glsl_name": "u_cyan",
+      "type": "vec3",
+      "runtime": false
+    }
+  ],
+  "velvet_light": [
+    {
+      "name": "qt_Matrix",
+      "glsl_name": "u_qt_Matrix",
+      "type": "mat4",
+      "runtime": true
+    },
+    {
+      "name": "qt_Opacity",
+      "glsl_name": "u_qt_Opacity",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_time",
+      "glsl_name": "u_layercake_time",
+      "type": "float",
+      "runtime": true
+    },
+    {
+      "name": "layercake_resolution",
+      "glsl_name": "u_layercake_resolution",
+      "type": "vec2",
+      "runtime": true
+    },
+    {
+      "name": "position_x",
+      "glsl_name": "u_position_x",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "position_y",
+      "glsl_name": "u_position_y",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "radius",
+      "glsl_name": "u_radius",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "softness",
+      "glsl_name": "u_softness",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "intensity",
+      "glsl_name": "u_intensity",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "drift",
+      "glsl_name": "u_drift",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "angle",
+      "glsl_name": "u_angle",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "stretch",
+      "glsl_name": "u_stretch",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "grain",
+      "glsl_name": "u_grain",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "speed",
+      "glsl_name": "u_speed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "time_offset",
+      "glsl_name": "u_time_offset",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "seed",
+      "glsl_name": "u_seed",
+      "type": "float",
+      "runtime": false
+    },
+    {
+      "name": "background",
+      "glsl_name": "u_background",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "warm",
+      "glsl_name": "u_warm",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "cool",
+      "glsl_name": "u_cool",
+      "type": "vec3",
+      "runtime": false
+    },
+    {
+      "name": "blue",
+      "glsl_name": "u_blue",
+      "type": "vec3",
+      "runtime": false
+    }
+  ]
+}

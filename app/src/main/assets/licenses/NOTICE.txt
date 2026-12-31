@@ -1,0 +1,39 @@
+Toast third-party notices
+
+Fonts are supplied by Android on this device. No font files are distributed in this app.
+
+AndroidX (including Compose, Material 3, Activity, Lifecycle, Core, Room,
+DataStore, WindowManager and graphics-path): The Android Open Source Project.
+Kotlin, kotlinx.coroutines and kotlinx.serialization: JetBrains and contributors.
+Guava ListenableFuture: Google and contributors.
+Okio 3.4.0: Square, Inc. and contributors (https://github.com/square/okio).
+JSpecify annotations: The JSpecify Authors.
+JetBrains annotations: JetBrains and contributors.
+These runtime components are distributed under the Apache License, Version 2.0.
+See Apache-2.0.txt. Dependency-provided META-INF notices are retained in the APK.
+
+Theme recipes, procedural/vector decoration and the neutral Toast launcher
+artwork were authored for this application; no external stock artwork is used.
+
+Exact resolved runtime coordinates, producer license metadata, source links
+and artifact hashes are included with the source delivery in
+docs/licenses/runtime-dependencies.tsv and docs/source-inventory.md.
+Toast's original code is licensed under the MIT License. See Toast-MIT.txt.
+
+Night Console action icons: History, Settings, Open in Full, Chevron Right.
+Google Material Design Icons (outlined, 24px), Apache License Version 2.0.
+Source: https://github.com/google/material-design-icons
+The upstream SVG paths are converted to Android vector resources; Open in Full's
+polygon uses the same vertex coordinates as an equivalent closed vector path.
+See MaterialIcons-Apache-2.0.txt and docs/assets.md for provenance and hashes.
+
+Night Console companion icons also include Arrow Back, Search, Delete Outline,
+Check, Tune and Expand More from the same official Google Material collection.
+Their exact SVG source hashes and links are recorded in docs/assets.md.
+
+Favorites Star and Star Outline actions also use the official Google Material
+Design Icons paths under the same Apache 2.0 license. Source hashes and links
+are recorded in docs/assets.md.
+
+The More menu uses the Google Material Design Icons more_vert path under
+the same Apache 2.0 license. Source hash and link are in docs/assets.md.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Toast — Ovenling app icon</title>
+  <desc>A cream toast slice with a warm darker crust and amber butter offset up and right on a dark navy rounded tile.</desc>
+  <rect x="4" y="4" width="504" height="504" rx="128" fill="#17212D"/>
+  <g transform="scale(7.1111111111) translate(-18 -18)">
+    <path fill="#E5C78F" d="M39,29 L69,29 Q79,29 79,39 L79,69 Q79,79 69,79 L39,79 Q29,79 29,69 L29,39 Q29,29 39,29 Z"/>
+    <path fill="#FFF1CF" d="M39,32 L69,32 Q76,32 76,39 L76,69 Q76,76 69,76 L39,76 Q32,76 32,69 L32,39 Q32,32 39,32 Z"/>
+    <path fill="#FFC34B" d="M53,39 L65,39 Q68,39 68,42 L68,54 Q68,57 65,57 L53,57 Q50,57 50,54 L50,42 Q50,39 53,39 Z"/>
+  </g>
+</svg>

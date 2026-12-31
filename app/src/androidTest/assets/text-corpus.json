@@ -1,0 +1,92 @@
+[
+  {
+    "id": "latin",
+    "text": "Taxi 007",
+    "mayReject": false
+  },
+  {
+    "id": "spaces",
+    "text": "  0007  Smith  ",
+    "mayReject": false
+  },
+  {
+    "id": "tabs",
+    "text": "A\tB",
+    "mayReject": false
+  },
+  {
+    "id": "accents",
+    "text": "Álvaro Café Ä é",
+    "mayReject": false
+  },
+  {
+    "id": "blank-lines",
+    "text": "A\n\n\n\n\n\n\n\n\n\n\n",
+    "mayReject": true
+  },
+  {
+    "id": "arabic",
+    "text": "مرحبا 007",
+    "mayReject": true
+  },
+  {
+    "id": "hebrew-digits",
+    "text": "שלום 00123",
+    "mayReject": true
+  },
+  {
+    "id": "cjk",
+    "text": "東京駅出口集合場所",
+    "mayReject": true
+  },
+  {
+    "id": "thai",
+    "text": "สวัสดีประเทศไทย",
+    "mayReject": true
+  },
+  {
+    "id": "devanagari",
+    "text": "नमस्ते भारत",
+    "mayReject": true
+  },
+  {
+    "id": "emoji",
+    "text": "👩🏽‍🚀 👨‍👩‍👧‍👦",
+    "mayReject": true
+  },
+  {
+    "id": "flags",
+    "text": "🇬🇧 🇯🇵",
+    "mayReject": true
+  },
+  {
+    "id": "long-reference",
+    "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "mayReject": true
+  },
+  {
+    "id": "tall-marks",
+    "text": "Á̈̄",
+    "mayReject": true
+  },
+  {
+    "id": "tag-england",
+    "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "mayReject": true
+  },
+  {
+    "id": "tag-scotland",
+    "text": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "mayReject": true
+  },
+  {
+    "id": "tag-wales",
+    "text": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+    "mayReject": true
+  },
+  {
+    "id": "tag-california",
+    "text": "🏴󠁵󠁳󠁣󠁡󠁿",
+    "mayReject": true
+  }
+]

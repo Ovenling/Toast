@@ -1,0 +1,116 @@
+{
+  "project": "Layercake",
+  "source_head": "a1c129c6d82f95289b8973abf3ca6fd433992139",
+  "captured_date": "2026-10-11",
+  "source_state": "Current working tree including existing uncommitted/untracked files; no configured Git origin",
+  "files": {
+    "aurora.frag": {
+      "bytes": 1034,
+      "sha256": "805335c4284cffd96e878f8ee42661ad6347143a6335deb9b81186f88a85503c",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/aurora.frag"
+    },
+    "background_noise.glsl": {
+      "bytes": 1136,
+      "sha256": "731c5b75245f4d19324a6f5116d44d029f3a38e6514d5909f574da464140dcf2",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/background_noise.glsl"
+    },
+    "builtin_quad.vert": {
+      "bytes": 263,
+      "sha256": "798c80313a1a85048036c14c35850276dbfce357231720f535de92d914ab2cd0",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/builtin_quad.vert"
+    },
+    "chromatic_weave.frag": {
+      "bytes": 3875,
+      "sha256": "6633935854382101fa1a6858ffaf8d1bb36c5352a8816bf3989c3df9dcff19f2",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/chromatic_weave.frag"
+    },
+    "dune_light.frag": {
+      "bytes": 3253,
+      "sha256": "0ab39a592b6512a0324516479929870d053c00373f851122d0fb057a73c8e292",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/dune_light.frag"
+    },
+    "eclipse_halo.frag": {
+      "bytes": 2974,
+      "sha256": "ff33d7636f48aee3cda0f714477fdf73afe74e1f0b2aa15775d45734d9e0da01",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/eclipse_halo.frag"
+    },
+    "ink_weather.frag": {
+      "bytes": 3952,
+      "sha256": "5aaa2db249958cb76bba2c0a490adedd3fc4cc647586b3a6cd02ef6c0698b3d2",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/ink_weather.frag"
+    },
+    "lava_lagoon.frag": {
+      "bytes": 8859,
+      "sha256": "bfadfd370d43c49519628faedb98e5fad3e3808402120e387ec819f4649fe9f6",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/lava_lagoon.frag"
+    },
+    "orbiting_arcs.frag": {
+      "bytes": 5617,
+      "sha256": "2cc414ac8b7b60f3f89ca2bac52a1c74462b4ae6a644bd997be65fed00df2b0f",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/orbiting_arcs.frag"
+    },
+    "paper_fold.frag": {
+      "bytes": 2688,
+      "sha256": "2a83249a116fa84077dfb8f64b449f41a8f6d5db062d930d1c6961663ad7cc60",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/paper_fold.frag"
+    },
+    "pentagon_tunnel.frag": {
+      "bytes": 2442,
+      "sha256": "7787d61d28a475405d3a753a6b1fc4467afae8caa44c6df280da98c132ccb45d",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/pentagon_tunnel.frag"
+    },
+    "porcelain_pulse.frag": {
+      "bytes": 2955,
+      "sha256": "953a0e1cb8b7931e73d01e6da730d41627a976bbfae269625e3ebded711d0701",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/porcelain_pulse.frag"
+    },
+    "prism_drift.frag": {
+      "bytes": 3212,
+      "sha256": "d2361094289a5012e887f7cdef3318f1a69c347ede9f6ff70bef9cdbea64aa7f",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/prism_drift.frag"
+    },
+    "silk_current.frag": {
+      "bytes": 5975,
+      "sha256": "819d0548975a41a7dc03f54a29d7489b557e787dc0c0c6b172d5e3f6e7c5e936",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/silk_current.frag"
+    },
+    "swirly_tunnel.frag": {
+      "bytes": 2543,
+      "sha256": "fa8dcc0ebec9a6d34bc4d63cd2da8ca02bc93f62ede0e9fb53f24d5c92c2c4b9",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/swirly_tunnel.frag"
+    },
+    "synthwave.frag": {
+      "bytes": 5541,
+      "sha256": "e7b2f239c5a9169c6f27c76b2319773032f1784fbd1779cfa12119dd91e29b1a",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/synthwave.frag"
+    },
+    "topographic_drift.frag": {
+      "bytes": 5181,
+      "sha256": "ce969ce43f39be005741ce258b9ed6ae965df3282ed4101736d37985cec00127",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/topographic_drift.frag"
+    },
+    "velvet_light.frag": {
+      "bytes": 2638,
+      "sha256": "cf6ac9e1557ac27e292a8164ed027c8f197946e89029998fd837a0cb42ec3935",
+      "verification": "original-file-sha256",
+      "source_path": "src/shaders/velvet_light.frag"
+    }
+  }
+}

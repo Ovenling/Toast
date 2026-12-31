@@ -1,0 +1,21 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.superpowers/
+.tooling/
+*.keystore
+*.jks
+*.p12
+__pycache__/
+*.py[cod]
+/docs/verification/
+/docs/superpowers/
+/SOURCE-MANIFEST.json
+
+# Local development files
+/AGENTS.md
+/.codex/
+/.agents/
+*.pfx
+keystore.properties

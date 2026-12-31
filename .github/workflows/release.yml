@@ -1,0 +1,137 @@
+name: Toast APK and release
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+**']
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: toast-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      commit: ${{ steps.version.outputs.commit }}
+      version: ${{ steps.version.outputs.version }}
+      code: ${{ steps.version.outputs.code }}
+      unsigned_sha256: ${{ steps.unsigned.outputs.sha256 }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check source version and release tag
+        id: version
+        run: python3 scripts/publish-release.py plan
+      - name: Use the runner's Android SDK and JDK
+        run: |
+          test -r "$ANDROID_HOME/platforms/android-36/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
+          test -x "${JAVA_HOME_21_X64:?JDK 21 is required}/bin/java"
+          echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+          echo "$JAVA_HOME_21_X64/bin" >> "$GITHUB_PATH"
+      - name: Test, lint and assemble the unsigned release APK
+        run: ./gradlew --no-daemon --max-workers=2 :app:testDebugUnitTest :app:lintRelease :app:assembleRelease
+      - name: Record the unsigned APK checksum
+        id: unsigned
+        run: |
+          apk=app/build/outputs/apk/release/app-release-unsigned.apk
+          [[ -f "$apk" && -s "$apk" && ! -L "$apk" ]]
+          hash=$(sha256sum "$apk")
+          echo "sha256=${hash%% *}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: toast-unsigned-apk
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+          compression-level: 0
+          overwrite: true
+
+  sign:
+    if: github.event_name == 'push' && github.ref_type == 'tag' && !github.event.deleted
+    needs: build
+    runs-on: ubuntu-24.04
+    outputs:
+      release_sha256: ${{ steps.bundle.outputs.release_sha256 }}
+    env:
+      COMMIT: ${{ needs.build.outputs.commit }}
+      EXPECTED_SHA256: ${{ needs.build.outputs.unsigned_sha256 }}
+      VERSION: ${{ needs.build.outputs.version }}
+      VERSION_CODE: ${{ needs.build.outputs.code }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ env.COMMIT }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: toast-unsigned-apk
+          path: ${{ runner.temp }}/toast-unsigned
+      - name: Verify the checkout and unsigned APK before signing
+        run: |
+          test "$(git rev-parse HEAD)" = "$COMMIT"
+          apk="$RUNNER_TEMP/toast-unsigned/app-release-unsigned.apk"
+          [[ -f "$apk" && -s "$apk" && ! -L "$apk" ]]
+          hash=$(sha256sum "$apk")
+          test "${hash%% *}" = "$EXPECTED_SHA256"
+          mkdir "$RUNNER_TEMP/toast-release"
+      - name: Sign and verify the APK
+        env:
+          TOAST_KEYSTORE_BASE64: ${{ secrets.TOAST_KEYSTORE_BASE64 }}
+          TOAST_KEYSTORE_PASSWORD: ${{ secrets.TOAST_KEYSTORE_PASSWORD }}
+          TOAST_SIGNER_SHA256: 8514f4ec95dc90b2a33cb9f6d842dc73608f4dda1dbb489782e586ebb2d39d98
+        run: |
+          export JAVA_HOME="${JAVA_HOME_21_X64:?JDK 21 is required}"
+          bash scripts/sign-release-apk.sh "$RUNNER_TEMP/toast-unsigned/app-release-unsigned.apk" \
+            "$RUNNER_TEMP/toast-release/toast-$VERSION.apk" "$VERSION" "$VERSION_CODE"
+      - name: Bind the signed APK and checksums to the signing job
+        id: bundle
+        run: |
+          cd "$RUNNER_TEMP/toast-release" || exit 1
+          apk="toast-$VERSION.apk"
+          [[ -f "$apk" && -s "$apk" && ! -L "$apk" ]]
+          sha256sum "$apk" > SHA256SUMS
+          sha256sum --check --strict SHA256SUMS
+          hash=$(sha256sum SHA256SUMS)
+          echo "release_sha256=${hash%% *}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: toast-release-assets
+          path: ${{ runner.temp }}/toast-release
+          if-no-files-found: error
+          compression-level: 0
+          overwrite: true
+
+  publish:
+    if: github.event_name == 'push' && github.ref_type == 'tag' && !github.event.deleted
+    needs: [build, sign]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      attestations: read
+    env:
+      COMMIT: ${{ needs.build.outputs.commit }}
+      VERSION: ${{ needs.build.outputs.version }}
+      RELEASE_SHA256: ${{ needs.sign.outputs.release_sha256 }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ env.COMMIT }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: toast-release-assets
+          path: ${{ runner.temp }}/toast-release
+      - name: Verify draft assets and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/publish-release.py publish "$RUNNER_TEMP/toast-release"
