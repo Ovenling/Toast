@@ -11,6 +11,8 @@
 
 Toast turns an Android phone or tablet into a fullscreen sign. Enter a name, order number, or message and tap **Show**. Toast fits the complete message on screen. Save signs to Favorites, reopen them from History or customize one of the 82 themes.
 
+![Toast’s Sky Lanterns message preview beside the text customization controls](docs/images/screenshot.webp)
+
 Open **Themes** and scroll the category row to **Postcards**. Alpine Glow, Red Mesa, Blue Hour and Lemon Grove are still illustrations. Harbor Lights, Sky Lanterns, Meteor Lake, Cloud Nine and Firefly Fen animate behind the message. Select a row for a live preview or open its menu to customize the sky, artwork and motion.
 
 Long-press Toast in the Android launcher to see shortcuts for up to seven recently shown messages from History. The launcher may show fewer. Tap a message to display the complete saved sign fullscreen with its original theme. Your current draft stays in the editor.
